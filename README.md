@@ -48,8 +48,8 @@ Experience the seamless and intuitive interface of NoteSphere.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/note_app.git
-   cd note_app
+   git clone https://github.com/nazmul-islam-abir/todo_flutter.git
+   cd todo_flutter
    ```
 
 2. **Install dependencies:**
@@ -83,7 +83,7 @@ lib/
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/yourusername/note_app/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/nazmul-islam-abir/todo_flutter/issues).
 
 ## ⭐️ Show your support
 
@@ -91,4 +91,4 @@ Give a ⭐️ if this project helped you!
 
 ---
 
-<p align="center">Developed with ❤️ by <a href="https://github.com/Nazmul">Nazmul</a></p>
+<p align="center">Developed with ❤️ by <a href="https://github.com/nazmul-islam-abir">Nazmul</a></p>
